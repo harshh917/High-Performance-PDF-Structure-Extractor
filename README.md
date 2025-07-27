@@ -52,3 +52,15 @@ The core of the solution is a Python script that leverages the `pdfplumber` libr
 
 This heuristic-based approach is highly effective, fast, and avoids the overhead and size constraints of machine learning models.
 
+## Conclusion
+
+This project successfully delivers a practical, high-performance solution for Challenge 1A. By leveraging a smart, non-ML heuristic, it proves that complex document structures can be extracted efficiently while strictly adhering to the critical constraints of speed, size, and offline execution.
+
+The final solution is:
+*   **Fast & Lightweight:** Easily meets the performance and resource benchmarks.
+*   **Intelligent:** Effectively identifies document hierarchy without the overhead of large models.
+*   **Robust & Testable:** Fully containerized with Docker for reliable, one-command execution.
+
+Ultimately, this project showcases a pragmatic and effective approach to building production-ready document processing systems.
+
+
