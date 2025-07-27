@@ -17,19 +17,27 @@ Ensure **Docker Desktop** is installed and running on your system.
 
 Open your terminal in the project's root directory and run the following command:
 
+docker build --platform linux/amd64 -t pdf-processor .
 
 **2. Prepare Input/Output Folders**
 
 Make sure your project folder has the following structure:
 
+Challenge_1a/
+├── sample_pdfs/ <-- Place your input PDFs here
+│ └── example.pdf
+└── output/ <-- This folder will contain the JSON results
 
-**3. Run the Container to Process PDFs**
+*3. Run the Container to Process PDFs**
 
 Execute the following command in your terminal. It will mount your local folders into the container and process the PDFs.
 
 **For Command Prompt (CMD) or Git Bash:**
+docker run --rm -v "%cd%/sample_pdfs:/app/input:ro" -v "%cd%/output:/app/output" --network none pdf-processor
 
 **For PowerShell:**
+
+docker run --rm -v "${pwd}/sample_pdfs/:/app/input:ro" -v "${pwd}/output/:/app/output" --network none pdf-processor
 
 After the command finishes, you will find the generated `.json` files inside your `output` folder.
 
@@ -43,3 +51,4 @@ The core of the solution is a Python script that leverages the `pdfplumber` libr
 4.  **JSON Output:** The final structured data, including the title and a hierarchical outline, is written to a JSON file, conforming to the required output schema.
 
 This heuristic-based approach is highly effective, fast, and avoids the overhead and size constraints of machine learning models.
+
