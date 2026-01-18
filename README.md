@@ -1,4 +1,4 @@
-# High-Performance PDF Structure Extractor (Adobe Hackathon - Challenge 1A)
+# High-Performance PDF Structure Extractor 
 
 This project is a high-performance, lightweight solution for Challenge 1A of the Adobe India Hackathon. It is designed to rapidly extract structured data (title and hierarchical outline) from PDF documents, strictly adhering to all critical performance and resource constraints.
 
