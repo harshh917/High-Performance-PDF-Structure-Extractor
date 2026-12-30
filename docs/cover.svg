@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250"><title>PDF Structure Extractor — Offline detection of titles and headings</title><defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#ffce7e"/></marker></defs><rect width="960" height="250" rx="18" fill="#0e2334"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="46" text-anchor="start" font-size="16" fill="#ffce7e" font-weight="700">ADOBE INDIA HACKATHON    /    CHALLENGE 1A</text>
+<text x="40" y="115" text-anchor="start" font-size="46" fill="#f4faf9" font-weight="700">PDF Structure Extractor</text>
+<text x="42" y="159" text-anchor="start" font-size="20" fill="#d5dfec" font-weight="400">From page typography to a JSON outline, entirely offline.</text>
+<text x="42" y="211" text-anchor="start" font-size="18" fill="#82dfd2" font-weight="700">Python     /     pdfplumber     /     Docker     /     CPU only</text>
+<rect x="672" y="27" width="242" height="194" rx="13" fill="#17354a" stroke="#82dfd2" />
+<text x="697" y="69" text-anchor="start" font-size="19" fill="#ffce7e" font-weight="700">H1</text>
+<path stroke="#82dfd2" stroke-width="5" d="M739 62H886"/>
+<text x="719" y="110" text-anchor="start" font-size="19" fill="#ffce7e" font-weight="700">H2</text>
+<path stroke="#82dfd2" stroke-width="5" d="M761 103H886"/>
+<text x="741" y="151" text-anchor="start" font-size="19" fill="#ffce7e" font-weight="700">H3</text>
+<path stroke="#82dfd2" stroke-width="5" d="M783 144H886"/>
+<text x="719" y="192" text-anchor="start" font-size="19" fill="#ffce7e" font-weight="700">H2</text>
+<path stroke="#82dfd2" stroke-width="5" d="M761 185H886"/>
+</g></svg>

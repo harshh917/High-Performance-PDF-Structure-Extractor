@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="715" viewBox="0 0 960 715"><title>PDF files become positioned words, ordered lines and a document-wide size map, then JSON outlines.</title><defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#ffce7e"/></marker></defs><rect width="960" height="715" rx="18" fill="#0e2334"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="44" text-anchor="start" font-size="19" fill="#82dfd2" font-weight="700">01   /   SYSTEM ARCHITECTURE</text>
+<rect x="185" y="71" width="590" height="80" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="480" y="103" text-anchor="middle" font-size="21" fill="#ffce7e" font-weight="700">Batch runner  /  main()</text>
+<text x="480" y="130" text-anchor="middle" font-size="17" fill="#d5dfec" font-weight="400">Read top-level *.pdf files from /app/input</text>
+<path d="M480 151V192" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="185" y="196" width="590" height="80" rx="13" fill="#17354a" stroke="#82dfd2" />
+<text x="480" y="228" text-anchor="middle" font-size="21" fill="#82dfd2" font-weight="700">Document reader  /  pdfplumber</text>
+<text x="480" y="255" text-anchor="middle" font-size="17" fill="#d5dfec" font-weight="400">Extract words with positions, sizes and font names</text>
+<path d="M480 276V317" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="185" y="321" width="590" height="80" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="480" y="353" text-anchor="middle" font-size="21" fill="#ffce7e" font-weight="700">Line builder  /  group_lines()</text>
+<text x="480" y="380" text-anchor="middle" font-size="17" fill="#d5dfec" font-weight="400">Group by rounded top coordinate and sort by horizontal position</text>
+<path d="M480 401V435H248V458" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M480 401V435H712V458" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="38" y="462" width="420" height="80" rx="13" fill="#17354a" stroke="#82dfd2" />
+<text x="248" y="494" text-anchor="middle" font-size="21" fill="#82dfd2" font-weight="700">Ordered lines</text>
+<text x="248" y="521" text-anchor="middle" font-size="17" fill="#d5dfec" font-weight="400">Text, page and first-word size</text>
+<rect x="502" y="462" width="420" height="80" rx="13" fill="#17354a" stroke="#82dfd2" />
+<text x="712" y="494" text-anchor="middle" font-size="21" fill="#82dfd2" font-weight="700">Document typography</text>
+<text x="712" y="521" text-anchor="middle" font-size="17" fill="#d5dfec" font-weight="400">Body size and heading size map</text>
+<path d="M248 542V568H480V599" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M712 542V568H494" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="170" y="603" width="620" height="80" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="480" y="635" text-anchor="middle" font-size="21" fill="#ffce7e" font-weight="700">JSON writer  /  /app/output</text>
+<text x="480" y="662" text-anchor="middle" font-size="17" fill="#d5dfec" font-weight="400">One file per successful input · title and ordered outline</text>
+</g></svg>

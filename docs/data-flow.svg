@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="648" viewBox="0 0 960 648"><title>An example with an 11 pt body maps 24 pt to H1, 18 pt to H2 and 14 and 13 pt to H3.</title><defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#ffce7e"/></marker></defs><rect width="960" height="648" rx="18" fill="#0e2334"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="44" text-anchor="start" font-size="19" fill="#82dfd2" font-weight="700">02   /   HEADING DETECTION   /   ILLUSTRATIVE INPUT</text>
+<rect x="36" y="80" width="53" height="42" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="62" y="108" text-anchor="middle" font-size="19" fill="#ffce7e" font-weight="700">01</text>
+<text x="115" y="99" text-anchor="start" font-size="22" fill="#f4faf9" font-weight="700">Collect one size per line</text>
+<text x="115" y="131" text-anchor="start" font-size="18" fill="#d5dfec" font-weight="400">24, 18, 14, 13, 12, 11, 11, 11, 11 pt   ·   Sample page in reading order.</text>
+<path d="M62 123v45" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="36" y="174" width="53" height="42" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="62" y="202" text-anchor="middle" font-size="19" fill="#ffce7e" font-weight="700">02</text>
+<text x="115" y="193" text-anchor="start" font-size="22" fill="#f4faf9" font-weight="700">Find the most common size</text>
+<text x="115" y="225" text-anchor="start" font-size="18" fill="#d5dfec" font-weight="400">11 pt occurs four times. The extractor uses it as the body size.</text>
+<path d="M62 217v45" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="36" y="268" width="53" height="42" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="62" y="296" text-anchor="middle" font-size="19" fill="#ffce7e" font-weight="700">03</text>
+<text x="115" y="287" text-anchor="start" font-size="22" fill="#f4faf9" font-weight="700">Apply the strict cutoff</text>
+<text x="115" y="319" text-anchor="start" font-size="18" fill="#d5dfec" font-weight="400">Keep sizes greater than 12 pt. A 12 pt line does not qualify.</text>
+<path d="M62 311v45" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="36" y="362" width="53" height="42" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="62" y="390" text-anchor="middle" font-size="19" fill="#ffce7e" font-weight="700">04</text>
+<text x="115" y="381" text-anchor="start" font-size="22" fill="#f4faf9" font-weight="700">Rank the remaining sizes</text>
+<text x="115" y="413" text-anchor="start" font-size="18" fill="#d5dfec" font-weight="400">24 pt → H1      /      18 pt → H2      /      14 pt and 13 pt → H3</text>
+<path d="M62 405v45" stroke="#ffce7e" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="36" y="456" width="53" height="42" rx="13" fill="#17354a" stroke="#ffce7e" />
+<text x="62" y="484" text-anchor="middle" font-size="19" fill="#ffce7e" font-weight="700">05</text>
+<text x="115" y="475" text-anchor="start" font-size="22" fill="#f4faf9" font-weight="700">Build the outline in reading order</text>
+<text x="115" y="507" text-anchor="start" font-size="18" fill="#d5dfec" font-weight="400">Copy the first H1 into the title and keep that same line in the outline.</text>
+<rect x="35" y="548" width="890" height="68" rx="13" fill="#17354a" stroke="#82dfd2" />
+<text x="480" y="589" text-anchor="middle" font-size="20" fill="#82dfd2" font-weight="700">Result   /   One title and four outline entries across three levels.</text>
+</g></svg>
